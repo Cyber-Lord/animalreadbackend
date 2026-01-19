@@ -1,0 +1,8 @@
+venv/
+.venv/
+.pa_venv/
+__pycache__/
+*.pyc
+staticfiles/
+db.sqlite3
+media/
