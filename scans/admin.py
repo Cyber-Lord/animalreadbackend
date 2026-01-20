@@ -6,4 +6,5 @@ from . models import Animal
 class ScanAdmin(admin.ModelAdmin):
     list_display = ['tag_no', 'status', 'last_seen']
     
-admin.site.register(Animal)
+
+admin.site.register(Animal, ScanAdmin)
